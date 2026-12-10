@@ -120,7 +120,7 @@ button {
     width: 160px;
 }
 
-h2 {
+.information h2 {
     color: #1F2937;
     font-size: 40px;
     font-weight: 900;
@@ -138,7 +138,7 @@ h2 {
     background-color: #E5E7EB;
     display: flex;
     justify-content: center;
-    height: 500px;
+    height: 400px;
     align-items: center;
 }
 
@@ -150,4 +150,54 @@ h2 {
 
 .quote-container {
     width: 800px;
+}
+
+.cta {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cta-container {
+    background-color: #3882F6;
+    width: 1024px;
+    height: 150px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cta-container h2 {
+    color: white;
+    margin: 0;
+}
+
+.cta-container p {
+    color: white;
+}
+
+.cta-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 100px;
+}
+
+.cta-button {
+    border: 3px solid white;
+    border-radius: 8px;
+    height: 40px;
+    margin-right: 100px;
+}
+
+footer {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    color: white;
+    font-size: 18px;
 }
