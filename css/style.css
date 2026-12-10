@@ -126,3 +126,28 @@ h2 {
     font-weight: 900;
     margin: 48px;
 }
+
+.quote p {
+    font-style: italic;
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 300;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    height: 500px;
+    align-items: center;
+}
+
+.quote .attribution {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: end;
+}
+
+.quote-container {
+    width: 800px;
+}
